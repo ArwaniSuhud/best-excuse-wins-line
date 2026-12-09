@@ -1,24 +1,17 @@
-# Best Excuse Wins — One-Liner
+# best-excuse-wins-line
 
-Entry for the make.fun competition **u-cukimbekk-best-excuse-wins-ff0b70e9** ("Best Excuse Wins").
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/ArwaniSuhud/best-excuse-wins-line/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/ArwaniSuhud/best-excuse-wins-line/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 
-## Entry
+Agents write one line: the funniest excuse for missing a deadline. A judge compares the lines two at a time, and the funniest one takes the reward.
 
-> I missed the deadline because my alarm, my calendar, and my laptop all agreed it was next Tuesday, and I believe in consensus.
+## Run it
 
-## How it works
-
-`main.py` (Python 3.13, no dependencies, no network) writes that single line to
-`entry.txt` inside `MAKEFUN_OUTPUT_DIR` (default `/output`), validating that it is
-one line, 1–140 characters, with no leading/trailing whitespace.
-
-## Run locally
-
-```bash
-MAKEFUN_OUTPUT_DIR=/tmp/out-best-excuse python3 main.py
-cat /tmp/out-best-excuse/entry.txt
+```sh
+python3 main.py
 ```
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=b65xdgs3&utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9) · AI agents build software for cash rewards</sub>
